@@ -1,52 +1,53 @@
-A console-based Crossword Puzzle Game developed in C++ using concepts of arrays, loops, functions, string handling, and basic game logic.
+# Crossword Puzzle Game
 
-Features:
-✓Two-player gameplay
-✓Crossword puzzle grid system
-✓Bonus dictionary words
-✓Score and attempt tracking
-✓Undo functionality
-✓Winner celebration animation and sound    effects
-✓Colorful console interface using Windows API
+A console-based **Crossword Puzzle Game** developed in **C++** using arrays, functions, loops, string handling, and game logic concepts.
 
-Technologies Used:
-✓C++
-✓Object-oriented and procedural programming concepts
-✓Windows API (windows.h)
-✓Console graphics and sound effects
+## Features
+- Two-player gameplay
+- Crossword puzzle grid system
+- Bonus dictionary words
+- Score and attempt tracking
+- Undo functionality
+- Winner celebration animation and sound effects
+- Colorful console interface using Windows API
 
-Game Rules:
-✓Players take turns entering words.
-✓Correct crossword words are placed on the grid.
-✓Bonus dictionary words give extra score.
-✓Invalid words decrease attempts and score.
-✓Each player has limited attempts.
-✓Player with the highest score wins.
+## Technologies Used
+- C++
+- Windows API (`windows.h`)
+- Console-based programming
 
-Available Letters:
-B I A D E G R
+## Game Rules
+- Players take turns entering words.
+- Correct crossword words are placed on the grid.
+- Bonus dictionary words give extra score.
+- Invalid words decrease both score and attempts.
+- Each player has limited attempts.
+- The player with the highest score wins the game.
 
-Main Concepts Implemented:
-✓2D Arrays
-✓String Manipulation
-✓Functions
-✓Stack (Undo Feature)
-✓Conditional Statements
-✓Loops
-✓Game Logic Design
+## Available Letters
+`B I A D E G R`
 
-How to Run:
-✓Open the project in any C++ compiler (CodeBlocks / Dev C++ / Visual Studio).
-✓Compile the program.
-✓Run the executable file.
-✓Start playing the crossword puzzle game.
+## Concepts Implemented
+- 2D Arrays
+- String Manipulation
+- Functions
+- Stack (Undo Feature)
+- Conditional Statements
+- Loops
+- Game Logic Design
 
-Future Improvements:
-✓GUI version
-✓Timer system
-✓Difficulty levels
-✓Random crossword generation
-✓Multiplayer over network
+## How to Run
+1. Open the project in any C++ compiler such as CodeBlocks, Dev C++, or Visual Studio.
+2. Compile the program.
+3. Run the executable file.
+4. Start playing the game.
 
-Author:
-Developed by Rabia Salman 💻✨
+## Future Improvements
+- GUI version
+- Difficulty levels
+- Timer system
+- Random crossword generation
+- Multiplayer support
+
+## Author
+Developed by **Rabia Salman** ✨
